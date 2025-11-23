@@ -1,0 +1,75 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: rgb(12, 0, 0);
+}.navbar{
+    background: #6db1c7;
+background: linear-gradient(90deg, rgba(109, 177, 199, 1) 0%, rgba(183, 237, 197, 1) 43%, rgba(227, 211, 179, 1) 100%);;
+border-radius: 8px;
+padding: 15px;
+}
+
+.nav-container{
+    display: flex;
+    justify-content: space-between;
+    justify-items: center;
+    max-width: 1200px;
+    margin: auto;
+
+}
+.logo-text{
+    color:azure;
+    font-size: 100;
+}
+.nav-links{
+    display: flex;
+    gap:0.6rem;
+}
+.nav-link{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    padding: 8px 16px;
+    border-radius: 50px;
+    transition: background-color 0.9s;
+}
+
+.nav-link:hover {
+    background-color: #000000;
+    transition: all 0.9s ease-out;
+    transform: scale(1.1);
+}
+
+.content {
+    padding: 32px;
+}
+
+.content{
+  color: aliceblue;
+}
+main {
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-section {
+    text-align: center;
+}
+
+.hero-section h1 {
+    font-size: 40px;
+    margin-bottom: 8px;
+    color: #ffffff; 
+}
+
+.hero-section p {
+    font-size: 19px;
+    color: #ffffff; 
+}
